@@ -1,0 +1,11 @@
+streamlit
+groq
+requests
+SpeechRecognition
+python-dotenv
+gTTS
+Pillow
+pypdf
+python-docx
+reportlab
+ddgs
